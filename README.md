@@ -36,7 +36,7 @@ In 2025, total customers increased significantly, but profit fell. This dashboar
 - Excel - Raw Data
 
 ## Dashboard Preview
-![Dashboard](dashboard-screenshot.png)
+![Dashboard](sales_dashboard.png)
 
 ## Files in this Repo
 - `E-Commerce sales Analysis.pbix` - Power BI Dashboard File
