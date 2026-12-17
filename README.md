@@ -35,10 +35,18 @@ In 2025, total customers increased significantly, but profit fell. This dashboar
 - SQL - Data Cleaning & Analysis
 - Excel - Raw Data
 
+## Power BI Dashboard File
+
+- [E-Commerce sales Analysis.pbix](./E-Commerce sales Analysis.pbix) - Click cheste Power BI Dashboard File open avthadhi
+
+## SQL File
+
+- [E-commerce sales.sql](./E-commerce sales.sql) - Click cheste SQL Queries File open avthadhi
+
 ## Dashboard Preview
+
 ![Dashboard](sales_dashboard.png)
 
-## Files in this Repo
-- `E-Commerce sales Analysis.pbix` - Power BI Dashboard File
-- `E commerce sales.sql` - SQL Queries Used For Analysis
+
+
 
